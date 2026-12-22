@@ -1,0 +1,813 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 5
+/Kids [ 4 0 R 13 0 R 15 0 R 17 0 R 22 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+[ 11 0 R 12 0 R ]
+endobj
+6 0 obj
+<<
+/F1 7 0 R
+/F1-0 10 0 R
+/F1-1 19 0 R
+/F2 8 0 R
+/F3 9 0 R
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/Length 7542
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 56.69291 34.01575 Tm (CC425 PDC | SmogCast | 01 Problem Analysis) Tj T* ET
+BT 1 0 0 1 513.2307 34.01575 Tm (Page 1) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 778.8661 cm
+Q
+q
+1 0 0 1 62.69291 752.8661 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 5 Tm /F2 21 Tf 26 TL 132.2339 0 Td (01 Problem Analysis) Tj T* -132.2339 0 Td ET
+Q
+Q
+q
+1 0 0 1 62.69291 734.8661 cm
+q
+.266667 .266667 .266667 rg
+BT 1 0 0 1 0 3 Tm /F1 11 Tf 14 TL 124.5929 0 Td (SmogCast: 48-hour smog forecast for Lahore) Tj T* -124.5929 0 Td ET
+Q
+Q
+q
+1 0 0 1 62.69291 714.8661 cm
+q
+.266667 .266667 .266667 rg
+BT 1 0 0 1 0 3 Tm /F1 11 Tf 14 TL 109.1929 0 Td (Phase 1 | Activity A1.1 | Understanding the problem) Tj T* -109.1929 0 Td ET
+Q
+Q
+q
+1 0 0 1 62.69291 700.8661 cm
+Q
+q
+1 0 0 1 63.77953 570.8661 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 4 116 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Course) Tj T* ET
+Q
+Q
+q
+1 0 0 1 103.2126 116 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Parallel and Distributed Computing \(CC425\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 99 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Section) Tj T* ET
+Q
+Q
+q
+1 0 0 1 103.2126 99 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (V10) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 82 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Instructor) Tj T* ET
+Q
+Q
+q
+1 0 0 1 103.2126 82 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Sir Awais Nasir) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 65 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Group members) Tj T* ET
+Q
+Q
+q
+1 0 0 1 103.2126 54 cm
+q
+BT 1 0 0 1 0 13.5 Tm 11 TL /F1 8.5 Tf 0 0 0 rg (Zoobia Manzoor \(ID: f2023266589\)) Tj  T* (Laiba Nadeem \(ID: f2023266585\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 37 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Group name) Tj T* ET
+Q
+Q
+q
+1 0 0 1 103.2126 37 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Parallel Pair) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 20 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Group leader) Tj T* ET
+Q
+Q
+q
+1 0 0 1 103.2126 20 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Zoobia Manzoor) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Semester) Tj T* ET
+Q
+Q
+q
+1 0 0 1 103.2126 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (7th Fall 2026) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.6 .6 .6 RG
+.5 w
+n 0 130 m 467.7165 130 l S
+n 0 0 m 467.7165 0 l S
+n 0 0 m 0 130 l S
+n 467.7165 0 m 467.7165 130 l S
+n 0 113 m 467.7165 113 l S
+n 0 96 m 467.7165 96 l S
+n 0 79 m 467.7165 79 l S
+n 0 51 m 467.7165 51 l S
+n 0 34 m 467.7165 34 l S
+n 0 17 m 467.7165 17 l S
+n 99.2126 0 m 99.2126 130 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 558.8661 cm
+Q
+q
+1 0 0 1 62.69291 524.8661 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 7 Tm /F2 15 Tf 22 TL (1. What is the problem?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 462.8661 cm
+q
+BT 1 0 0 1 0 46 Tm 14 TL /F1 10 Tf 0 0 0 rg (Smog is a big health problem in Lahore. Every day at 6:00 pm the air-quality office gets the wind forecast) Tj T* (for the next 48 hours. By 8:00 pm it must tell the public what the smog will be like, and say whether) Tj T* (schools in each district should close. Our program has only ) Tj /F2 10 Tf (60 minutes) Tj /F1 10 Tf ( to finish the forecast, so the) Tj T* (officials get one hour to check it.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 386.8661 cm
+q
+BT 1 0 0 1 0 60 Tm 14 TL /F2 10 Tf 0 0 0 rg (How our program thinks about it.) Tj /F1 10 Tf ( We cut the 120 km x 120 km area around Lahore into many small) Tj T* (squares, like a chess board. Each square holds one number: how much PM2.5 \(tiny dust particles in the) Tj T* -0.128512 Tw (air\) is there. The program then repeats one small step again and again. In each step, a square gets its new) Tj T* 0 Tw (number by looking at its own old number and its four neighbours \(top, bottom, left, right\). Four things) Tj T* (change the number:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 366.8661 cm
+q
+BT 1 0 0 1 2 4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 14 4 Tm 14 TL /F2 10 Tf 0 0 0 rg (Wind \(advection\):) Tj /F1 10 Tf ( the wind carries smog from one square to the next.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 349.8661 cm
+q
+BT 1 0 0 1 2 4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 14 4 Tm 14 TL /F2 10 Tf 0 0 0 rg (Spreading \(diffusion\):) Tj /F1 10 Tf ( smog slowly spreads to nearby squares, like ink in water.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 332.8661 cm
+q
+BT 1 0 0 1 2 4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 14 4 Tm 14 TL /F2 10 Tf 0 0 0 rg (Fading \(decay\):) Tj /F1 10 Tf ( smog slowly becomes less over time.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 301.8661 cm
+q
+BT 1 0 0 1 2 18 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 14 18 Tm 14 TL /F2 10 Tf 0 0 0 rg (New smog \(emission\):) Tj /F1 10 Tf ( traffic, factories, brick kilns and crop burning add smog. The crop-burning) Tj T* (smog comes in from the east side.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 270.8661 cm
+q
+BT 1 0 0 1 0 18 Tm 14 TL /F2 10 Tf 0 0 0 rg (What goes in:) Tj /F1 10 Tf ( the data given by our instructor \(made-up, not real people's data\): where smog is added,) Tj T* (hourly wind for up to 32 slightly different forecasts, a map of 9 districts, and the population of each square.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 222.8661 cm
+q
+BT 1 0 0 1 0 32 Tm 14 TL /F2 10 Tf 0 0 0 rg (What comes out:) Tj /F1 10 Tf ( every hour, the average and highest smog in each district; how many people are) Tj T* (exposed; how many squares cross the danger levels \(150 and 250\); the 20 worst squares \(hotspots\); and) Tj T* (a simple map of the chance of crossing the danger level. Officials also get a two-page advisory note.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 160.8661 cm
+q
+BT 1 0 0 1 0 46 Tm 14 TL /F2 10 Tf 0 0 0 rg (Our goal.) Tj /F1 10 Tf ( Find out which square size, how many forecast copies, and which computer setup \(normal) Tj T* (one-core program, OpenMP, MPI or GPU\) gives a forecast that people can trust, inside the time and) Tj T* (machine limits. In Phase 1 we only understand the problem, plan how to share the work, and build a) Tj T* (correct one-core \(serial\) program.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 134.8661 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 6.5 Tm /F2 11.5 Tf 18 TL (Words we use) Tj T* ET
+Q
+Q
+q
+1 0 0 1 63.77953 62.86614 cm
+q
+.121569 .227451 .372549 rg
+n 0 68 467.7165 -17 re f*
+.952941 .964706 .980392 rg
+n 0 34 467.7165 -17 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 4 54 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Word) Tj T* ET
+Q
+Q
+q
+1 0 0 1 131.5591 54 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Simple meaning) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 37 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (PM2.5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 131.5591 37 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Very tiny dust particles in the air that go deep into the lungs) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 20 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Grid / cell) Tj T* ET
+Q
+Q
+q
+1 0 0 1 131.5591 20 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (The area cut into small squares; each square is a cell) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Time step) Tj T* ET
+Q
+Q
+q
+1 0 0 1 131.5591 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (One round of updating every square) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.6 .6 .6 RG
+.5 w
+n 0 68 m 467.7165 68 l S
+n 0 0 m 0 68 l S
+n 467.7165 0 m 467.7165 68 l S
+n 0 0 m 467.7165 0 l S
+n 0 51 m 467.7165 51 l S
+n 0 34 m 467.7165 34 l S
+n 0 17 m 467.7165 17 l S
+n 127.5591 0 m 127.5591 68 l S
+Q
+Q
+Q
+ 
+
+Q
+
+endstream
+endobj
+12 0 obj
+<<
+/Length 459
+>>
+stream
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+62.2 271.7898 468 25.5 re
+f*
+0 0 0 rg
+BT
+/F1-0 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 62.7 288.7898 Tm
+(What goes in\072 made\055up data from the course generator\072 starting PM2\0565 and\054 for each hour and square\054) Tj
+T*
+ET
+BT
+1 0 0 1 62.7 274.7898 Tm
+(new smog and wind\056 District map\054 population and east inflow are our assumptions \050see section 6\051\056) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+13 0 obj
+<<
+/Contents 14 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+14 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 3389
+>>
+stream
+Gau0FacbC<'#"/m1456HWn?)QboA(cjXhh5m:o]_I&RKA5n\!sTL%"@Fj.m%-G[#?;(?f;]LX:R,*A:<q&UXh>l<XHs-!lL[sRoCN<c$cpD`Tg-\VBSiV!/UDpOl<"Z7j%\@M&rY.'?QGl4PLeA5qW*lUmeoTpU%U#UIH4G*G=AiDZB+2R?F)u's!ATE.8apPnp*o&6U8pLUoF-[k>;8.SX06$q!%6/a9(H?m%cGsk:AQoZDTZ<[<I+oqWSG@OM"Yf\!B+^o48VYKMkBg(="NU9"@>(rmk'e!sBbi`&MgYlk\MO!>#d1j$-k;_RSiP!8?\\@F1(NJbN1UJ:=Scm40KRe,eV4q0BLf\gd=19@f$Y,HKeX&ZK#\@D_0>NnIsp@pK"g5;4F5-9ZW-8<m"b3,!mc]I%#!`cmmL3P*&>f[O`+#*'11&jFu\A(n+Rm:s,Hg!Y6ufM$He7hM+Grg`H%oD:k#G_7\q__$)/np\cJ,#kpo`=\:U!I.[aR.au>T';.@/<+QrO)P-ld;k!*Djk3]/D9>qQJ#)Ol@n1`mJaYR0/m7=Pl0=cCREIh?\/GP<J:j!7g"4[l[[P__OWZ<cA;t<5#J@4$G\DfNVjD,"WZi!'h$Zp!kPC&sPF^EY_iI,W/3rFfus2KOqSft&"^E;>WY/%bWHWe+Fn1'.(G(!r!]tNIk)gL8qkW7rUIsa\/`uR'^h;.ULG<GAUc[5Z(=^'>3>n-/l(W28Xor+WIm+8oEcUZrRr<>jR`SrWQ)o[6^/o+8'gt0%lo,[V=P9<J*(t>A@CKMT2r-4urs1_;U>R.6j\%E\Y]f<73<6nbWHD(Qsl=C.Vrm?k"!8ehmecoU@.TmRcQa\%rDM8"rIJr=LX(Z&d&BFS164nIFj+Z\Jqf*/fbWnbBb+/PEM)Qc$dgLOb1`,EqiB.k*!MO9R&ru14(la.U"K<icloaQ/(6[..q6EL^R6r8URWn)ZK]TH#)kO7:ZjSo?,]p0[KWBu=\N=KObV+d-Xd-YZ9^%aIYID1@#Aj1,Wtqt>\uinob>i2IWK'o^>$@5Z]4<:#$Er'(_C?_@8^C`5JuL6;Gb'n]mGKWP,</V@^fa;6\YS-aB?:WV>$3;:<!7XX-o.\Vm'DlN(0J^Y<l,m[c(QtX=L5nZ(\L(86`[;;a'";#VVmV>f:HEYXX'u-n@pHl0XhbRe>F`n#RFa;?@"!B6<#KnRBb4QFP^+a+\]<K]OhLB`h"X=RG%rG(W4VdA5sDNJg+b47PMkZG';hBcUD;:2W;1h2"T?L1;AZ__]MNRV2-p=`mV4ODedh0bkm5!hM=f%NH>_?Xf,=#8:VGo-*UuA?GlDXpgq__gG2fo%fCkc#4mGaF.0:=9@(q2g!YZeK]Ia5E%gO!%B9-FiCg;(Q:"sl(]HXT&54p[&/MJ-X%7=0^r8d/5U"PF`sD#VT3Dea+rKL0&l9f4jg5#24Jt5lV%h%=_K?-<P&bX#j-D%IUp?d2LZC,GQLJ-@gL*du2Z.ZqM==W,paJ_XVb/GoM9LjgU8in!E`=GLp9UU<@R?4D,E\05ndA-g*=4b3m]e7V^&:@UVAiJS3df<e$';!A*3HjR>:e$GNW-`?$RAGGRl4rOlG*UBA?tsSbS9QEBdt=a"!p:#B/G[3<rIZk[F=V6?5S`ln?Qj#7RDn`gSX)rIEUJtBc2.h]q&&*W)@a*BXQAsoTf`"Ck>1Eh*p(I;N?Hhk^Or"!g7'7+#CV(0HkGXD\^H'/[$uRn#9<nC0jX@Zd-"(B\W&n%,4`t'TLuDS)'RM^Rup,/M9tdpA?urP2bA6Tf>mL>VgRZj3<$=#"=M_60'/H!g*VBdMa3$Luo;F@C*iJgc7#8"4qmOS;\4AEmbIMH=9kJSV#s7SV!U]4\8D'<]]RXH.plA)`YRpa4;pDf]U(M@IWG\Q/Ns:TU<=+I*2O=]f21ZiSp<q^XmI]\UmkKQ>Dr5EJOBlR+t8:YGk'%4^PViFK^e!iV/=&-Uj6^\TZ9fi>"k^33aX\\\iHD]=,Z9*LG\[2RF7C%h\2p<<!X0Lmi%)Le9$0WD5N0/7*/i'>!_@#6O\MlfI_UYT2e:"\<A_#J@Rm#?,3;TTl\D>18i)TWpN10f4c8Q7,mNmc:'c-md55'4.mW*ZmbZObt7r8bm'RG@$*&=]m^Y6;ZlCr):rV%Ir1P!Le8T16Mkgm347/QEW=s@2LJZX/gF6YXTUPV(bgPS&(=a-#_9R.QW]%jhpBuh+[guFUnA`QA,[OG0=4(R^OdV=Z0N1KqU8tXrBXJ3a\L>W3F4;#X6`QZIK=L?oc.eFK+,1DcW0d4.(]b.nTX'=*.,UmCSqS2!fbOCVOIu@\RV,R([DE7PVP7]_R0D>E3])@0VP#'PkCAfFi</e2lq@[a)T32R6=ti94(=Icd<cZifI[g19PLG4c_\GsYNuj`NlPRCTDf9h!`,@R;6l&s9_-Brt.6-UDcF(.;Y=*\B"/"l4eYAAR1maJR"`_!@JON=DBHZ>4LDUF*W9Wu.SY5Z'a@0H)8TN%uHM*FlW:6)9(cn*Q?7l2cCfF7/'!`###2N,g64R@*.pag)cM[h">+;$c?Ap2[;F#qnEMYp.nnDfKY.`BS\P'A:deRn:Zn4Nm<gT6CQW($o%"nGG+$q2;cs`o57&A'3t@@.@OGa\s!kLAim%"-83Rn@\tcW"65BAuS]jP<D^4g`/N&:$rotg?sgEcOmBFj9N@U!fp)/B"BC*:=8^_7l4er$cD2,]'Q9i$<nhNI5alN2TYkMLlh!tDIcd%F&(;JC,4AEmo''XS')h.PG>D:cr'[KV15p]k]aKl6oC$>atl(h9(^]goSsiQEiU57CY/)]htQZlrl9*dnBs#R4rmmSnoRVX-55q)Ss_SSfo1AJTm4CVAN9")-O7D_;"a)E[P"qq"sJClc*&Hj8/O!>E3nTH<tH;VI(c#-&_li_k`_%iZJP"_a0e2/6WAg,2Y3rG`,H"0da$:%rY:-E!Z$!'4Nn_X<F2toD23R9bLHTI:40a&Rj1KcSfVfm[Tg0#LFZKWAok'4J#PHb4<IBm>;=U_E"RFDdr//QSGc2.]*:8@W?U"5A9R49\WW`3TB/ro$Gk!SVb'p(H,sc]<_Ee^UI.+aL3N`![2c_=304b5C5$CsT9GSYK2TpCo2LcHpp<B[_KDM>q=V#CVk[qm+So6h5dru%:p$nQ9$f3r*aW(`dl'a3%Z!2>o;VS#\^B<,Z=:IIU3FekZhM;USY`X='!Y<_4-WiYVpZM=GsM`&-N0o[9AO!&Bs64UDKtI%4/9p^-i\:I\E`:"i_hoQT@#HI(O9MYi=0l5Ol"J?7t53W(eKfX00u>[Th,rj43]ab9fhnD7:8GNc.thCIT!d/]j;6is6Ws2TjkN6],VlS0VW,KW#%Sn0?]'sBE~>
+endstream
+endobj
+15 0 obj
+<<
+/Contents 16 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+16 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 3591
+>>
+stream
+Gau0GgN))Z&UjCTFDY$X`k)jPK(i"$6*%rLB'h1P,a\(p(Pp#RE6ZRn(QF^Na/9m7D<)jq"XPHf1EabV!.DH+I6_"Eif>Dc7N&upGB!)t!fOnN)D&pJi9g^Fj6k0Y2f2>U*MMH"f+$?=6I17MTB1eKYZg:oB6YR-/[-85Zs;LB]*q_A<t9<1qX7MT%;rL]F2b0u^R>pCQc3Ga1:YPRqHP>s>IaPDmX?F8A#Yc20\c41V-`bQ!.4@V+#s&`&Wa=%nQB6&*Y($LeD.-S+WQR(=E<PE/PMV=.=]JLXR6FoCApnVE0+^/D["W^-LcW>6.Xs>2PPpUj(Tu8fPa1geX)#WU)J4mE/+si9e%9bIKhgjMg'?FDACcJ)0cTnJHAOjKSs_CWsARuepP[9=83*94jfUO[hgd,SDWhBQR.WFb>Q06]hi+ZWt0.'bM>!VB/JOE^cokMW-1MGj)N_5?!n&PIY5CdCVmuhg6I918\S&G5J/l3?M$T:Mh^:,\4S0%U[S=4S2]+G/krU:CKA84W@LM[-uo@CU+&Y:m#1EjBs44DkdRW]qBW'sW?/6T]T0G1VRZW=\m8J:.A@`VBmr5G_#Xs\_tQOM7Qbo?(`4$p>V?541#Hs_bdPi&-R:D/pg!#+2LNEO4;Z:G!4YYe+5[p/b<cGP%R%ik4o>^^4(R/7-t[_Fns;LmpDnOXK4*l"b$sG3Xc%AOF!+k*7X,TZF@Hq2+^O3h*J8mVU(E69XDX7%Lri),9I"LrPi,be_U0g1Ue<*!D7*1!H98+N1/2$Q5^+RDb9W[Fm0/5SL5tt$IRuF:JaQA)[IX9F;DJHL;m_R-9KR<4_f:8nIiYB3TY"=>>&p''Ksp(]!C$BqI84aSYaX,[@)2Mbp.D8KZ\s)\WklA'BLKi-GoEI93_JGb=cVFZHE$Bjlnp(6OA3eki`oPG1Z9k(!:r&"FYu.]@<ncuX=9aO-ZQ1Kn2"ZO01ugQ?0R)^Mk<[m#)]jm-2HS8-u)@dmLgd[$?lP<,5s`b6qn-!D4'9r+DONXAn6*Ve.h;A0q4_'U@,f+Ag%eb8+-F6[3U5]NC6L_etSP1.ieLo"iUXIeCB,N4rq1[/8@edBB"2l7GWO,B=>8l/8C&T&rbDK!q^pn_>dgA7Qnl:Jth+:3"h)?YokO]KjCdi(W8]nftlJCfnDgWJ-T_.CGLR]f7;4/,6)$Fqr\n#.k^Ydk5?6HEo3.+fhcj#.tq3\@?.O\#FE]o^<mtA`H]5/"']%9QAD:GCipc,1[`%Zf7>7,Vup8(_tI8(THWreIL)X&:r]eBG5%!1g[Z<f7-a1ZI5c46KdH$P)h#2T&WuQ*<O^k@c@@?jb20;KG5q*<3:AgFf/H4=q/HfkZ=[&F9A4!#ImCRZYV(hBjJE$%6+fX`GT5WZi))m2LA.AEWoY_O$EQB3<d@PP\<<27eKDH#-SC.*Y>s!WECM\t<Dd\L-TnuP$,XUY#2CU!(>#,^Beq5]P#:lsM5I$0.5<U4AqTj8(3!cS_%":h>ACe?+Q>BjSYmq%JP=Q]hpB7tDlBn[LHXnd2+Y;ibF_<fXHPb1;#*YImNYMQ*XSf4I,1V=bJBu4VAY]VM"X/ijhRsH<u+ufY8M+c*W37r_k+l/PDcjnqQ,LL]p^;X[hN2<U_K6<lfeJY-\-$^>YY8RgXIBf!dF8N3omTE=K'%oq6n9C;>:_t@t-SV2DIV$%S?8=0b#6eBK9@(iV+oV,YAj5JXU=W5\>UL%5(m`:X@,PN%ee.[]4+L<KO:p;Ca7+[5Q7PX(-M<$Ua+bIts.<,&/3p<fno4r*a_Xbtqra<@lp7AonLcdS$G2)#_aT[%IDM$;9<7M3^G7EmSB]T4+rs7fbNiUU5ls1i_0;:j4KFoerM\i1J'"(aYjKkob]/pLcG")10YoS"2]"Kt#j-gdcD$9;nS%;5=pEPq=cVlP*"K=Ip9b-$jc4d8hpcB",QlcFhi#fm8nlet))b-[sVK#]GeEbP9@?IZK\m/sE5p%4d\SbaRC#R\mP1QsN_dmsQ+\m[RHl&7g-7OmP"`?_R4orOl4@QQEfTjI-E17\eoj/"8=-VC-[ZEY]M6S7O%FA)B-s$$n$ICXjKNeK'lSU.fem3^p]$(7@j?*8N&8S?1>:'U1coJZgh@PoC6>UEJ@($XcS1nr9"sB^!^B431e#.Z&jIQ7,B5a[qfV?I_DYKtD5dmHOiKY06(6l9M"4hd'R50]3reHr"[(+)!Fm;-?k`4J?VMQ16S6.<\-_M\qc>6$Fl4$[9KbB>PM6EG9]ZKc8#V6VKoL(fT29MN?gOJ348Jh3$Pm'g\nK"rnVl/<Ot(GT;aZ#WFR8Scc-52E$!=dN_([2V(Sk;t$/YU&]@J&N>iX^:V>[RX20k>"tZ>@7WYYW_o]'9ZDZ3Si05Hr=q-G+mK>@AB/>M4Z%;sdG9>Nc\-W1C!-FrUMZ/%'r0ielRfBpla35+ZX.;p6j_Q2rUhPZP.[cJ\p2q<p2%IP-oT6ds&J?mHer_l%:_[NX`qp3Gnli-jt'(a4hFM"l]j>'o(nbHUM=$"F2VUL>A!^ohPL0>]<pDtDZj-1;8"X.GP(0"?I[FQcX9Yq4^^o6P4J>_`%n/BPI_OIQ5cZf?Dki(q.KJ,@V803-oDeq\AO<H.GV0NB%[Dpf^(WO^c`fOZ.X=]#LkLdq^rX*FCDNE1(SV<C3En^_'o4i&FP)nGL45;aCj(dci'>SP*kVT_i0Xt_F)**0SKc)I,!l]-^e9&rU39CQ^CoLDIc<]F1!p8gi'+J',a8KZ]cB8'cc>&M%>WpK_CThM90\/(:_ICQ.fS[)O7+3pBoj\@WHH<>Np4M/!W><9KIEPW=W'g!b8D7+*]q@3',p&VPJN6\^Ql5Fs8;3#UPE4;EWX!"faf3J-O.1c6<JBEc`/F:l>=%m5o8&q`h<JY$o`"L9BmdhF'/4G+QMOgXXkp^O=+XNX2:P"jrGpVR&.]WL6Q,:kn?eKpq'CH.I;[)K(EV#*B_HAkPu#XuqBTf*]Xi_#4WeRC'<&'A?@12^LNL*+dJM]^E"B>95=2&Z%(=/@jJ?/knM;=iZW%@j,n_n&4eU'T'o*EM6XsPgX3#E512,G?gusC(<7+Jni_f1MgK8aqIA@,]RuX9/S`qh'"@I6,oPO.Dt1es,+'-cGNNQK?M'rj@MJHQ/j[&_q"E-(#\UWYIjS$/lLVDCWiDtIk711?VkhajfM,*A?+3?N<J'?pC'_p+:rc;=7$<eI#W/Ol5!q^8p]Y]M7,eJ1U;>L-%iKh&?-mFR==2=76HPJ>T55ldq#d*kD[+LUFF].l^Jc@Ym&=-G=O!HmBX-k+pQEaAXO=173t_VH-=GpXHFBq9g<]E"%!0`Q">;HZ?.),E$3?aVkbe=HB"CH]mN"_Zb1l3j8p!1o##1'BWgC!Eea2jZ/USKJuA:MJ%K!,%6tn#2$-H.(Wl>VQFNHY,$TEZ$,3>;&])Xo*B%-YGFYqF"m%Kq0?<adX>^@5ROCDc4J,]I7;Tb03oY(u&Q.2CBE$pm\X+$OPRnk2p+NJ)iQC]UioLhDaqTceLGcr1mtV-*8*HNs"K#KGZ';6<lPj](dgqGK9NaZqqp@:4I[0'5S,WONUb]g~>
+endstream
+endobj
+17 0 obj
+<<
+/Contents 18 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+18 0 obj
+[ 20 0 R 21 0 R ]
+endobj
+19 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+20 0 obj
+<<
+/Length 3154
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 56.69291 34.01575 Tm (CC425 PDC | SmogCast | 01 Problem Analysis) Tj T* ET
+BT 1 0 0 1 513.2307 34.01575 Tm (Page 4) Tj T* ET
+Q
+q
+1 0 0 1 63.77953 655.8661 cm
+q
+.121569 .227451 .372549 rg
+n 0 129 467.7165 -17 re f*
+.952941 .964706 .980392 rg
+n 0 73 467.7165 -28 re f*
+.952941 .964706 .980392 rg
+n 0 28 467.7165 -28 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 4 115 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (No.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 35.1811 115 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Assumption) Tj T* ET
+Q
+Q
+q
+1 0 0 1 256.2835 115 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Why this is sensible) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 98 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (A5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 35.1811 76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 24.5 Tm /F1 8.5 Tf 11 TL -0.101182 Tw (Smog leaves freely from the north, south and west sides.) Tj T* 0 Tw (On the east side the crop-burning smog comes in from) Tj T* (the data) Tj T* ET
+Q
+Q
+q
+1 0 0 1 256.2835 87 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.5 Tm /F1 8.5 Tf 11 TL (The project says the east inflow is part of the problem.) Tj T* (Free exits avoid fake smog piling up at the edge) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 59 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (A6) Tj T* ET
+Q
+Q
+q
+1 0 0 1 35.1811 48 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.5 Tm /F1 8.5 Tf 11 TL -0.03696 Tw (A "nested" design \(fine squares only over the city centre\)) Tj T* 0 Tw (is allowed if we label it clearly) Tj T* ET
+Q
+Q
+q
+1 0 0 1 256.2835 48 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.5 Tm /F1 8.5 Tf 11 TL (The client did not say no. It saves time and keeps) Tj T* (detail where people live) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 31 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (A7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 35.1811 31 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Our serial program is the reference for correct answers) Tj T* ET
+Q
+Q
+q
+1 0 0 1 256.2835 31 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (The project guide asks for a checked serial baseline) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 14 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (A8) Tj T* ET
+Q
+Q
+q
+1 0 0 1 35.1811 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.5 Tm /F1 8.5 Tf 11 TL (Time for reading and writing files counts inside the 60) Tj T* (minutes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 256.2835 14 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (R1 says "including input and output") Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.6 .6 .6 RG
+.5 w
+n 0 129 m 467.7165 129 l S
+n 0 112 m 0 129 l S
+n 0 0 m 0 112 l S
+n 467.7165 112 m 467.7165 129 l S
+n 467.7165 0 m 467.7165 112 l S
+n 0 0 m 467.7165 0 l S
+n 0 112 m 467.7165 112 l S
+n 31.1811 112 m 31.1811 129 l S
+n 252.2835 112 m 252.2835 129 l S
+n 0 73 m 467.7165 73 l S
+n 0 45 m 467.7165 45 l S
+n 0 28 m 467.7165 28 l S
+n 31.1811 0 m 31.1811 112 l S
+n 252.2835 0 m 252.2835 112 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 647.8661 cm
+Q
+q
+1 0 0 1 62.69291 636.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F3 8.5 Tf 11 TL (Note: the numbers in A1 and A2 are our starting choices. If our instructor gives different numbers, we will change them here.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+endstream
+endobj
+21 0 obj
+<<
+/Length 408
+>>
+stream
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-1 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+98.5 731.0898 213 32.5 re
+f*
+0 0 0 rg
+BT
+/F1-1 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 99 756.2898 Tm
+(Smog leaves freely from north\054 south and west\056) Tj
+T*
+ET
+BT
+1 0 0 1 99 745.2898 Tm
+(The dataset has no east inflow\054 so we use our) Tj
+T*
+ET
+BT
+1 0 0 1 99 734.2898 Tm
+(own assumed values there \050see A10\051) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+22 0 obj
+<<
+/Contents 23 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 24 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+23 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1607
+>>
+stream
+Gatm;a`?E"&A@rkqC#-MRK+.dLE%;[;O'ioO0-o:I"=gZK$A-<cl,p[j3u7I[)QQeQkW1;WrY$uqXk$s2En5AO&CMcQ>lY^!TUCh"*6%1Q@H]*j]O)E8/tf^/%%L/Kg(.LGIaCNXOZ_6Q61^2W`#3i?b>*Gg\9=h!r$EC\JEoWVp4/.bZBWpi@5M_?7UF6b=>[KCNo640ur:6j*1?;`C>G<R/?QXS*G(KGN$/7&;1'*&'$6@R>4[uo7cKR@V<M?2`sE#5?*+-OTTYC9@/N.^'0!&YqQg/g;jn!.:SQZ^hb<i=D2DV,;WI0PEuAFTCM^e(\7mAm!A"8Ku4iH8;KEZZ,H%(]INRn]>@$#93idj7[/Ych>YMJ%n%2Z@?!)(ZRkjT70Oq=rO!97S:aM#egf#.YZ!NhK0M.I/P((cb'O&q8l_t:hLbVeQ+.KFTco^_.b./2TX&n<U<F]jA,pa>Q5^Ge1C'Jg%e[ap:"$?)7;,u'Ku*_qFjb<k8^8L[O7OIR1o"VJ!,fU2JtmlCXP]^4HFdP")\1S1/+e)MU7T_U(UfCn^ii'$06$;jJJ5bs%pf"/oIZT.q6/;YhG9kM2"U7nbTD/^^ls!^_?79c[B-WHO5Q9^\p[6\Sae$kbnn6eV":U1#!dZDUH>32S_Sqr';9p/mcUuNn$^)p>OGIR5b+I,>[X-b(9eKcD8ZYNM-I7I7,b),>\?_\VS!RWh^`P9Ki+-Cr<*We#JPc\E*aWdaGVM[[1OKmZ-4n+1niUC*6)ug8=GRA6KoWMi<4uDq,nu.eDh=:MYX,@#(rF[_4<+i&L"r4/QWf2X,8<r@2aDlnH$fAa3ubp\3GrqAre]XO7Ve2dea(2gP(SFFJs>Fmm--hVHtEI(/RVAF1@2+ZVi!%MO''/-h\H=e]M9O7n/J_Or4O!p%_@IEKfr>me1Tp=a"1+>ct?[66n=J):biO9D5UDK-ijpBZo$fh9>crke9Ar4lTVGo#fIIVahf/&do!@0=c.>^45ZH++hI"rn/.gMc$Z=IJU]68MsR=eE3P^?$4^gPMC'')Sd9^]0_O`h>g[g'XfI!7C?^H"*,m0)_#8JgXI+r3=Rq>:&Hhu2'lZ3AVDg3NiD/4rb+-7iC#Hr(`DaTdrbG^T=P$'X\%>QKKTUR<%m_k38!PoQ[2Dupaj#]C)Dp?NEbm@_NU5'X!YlcPbuW5PbErD05SfA4Q!tMF9aTgq[:&!^JJ,'/Dbn`8I>rZjHBQnIH\V*\@V3.VLrO5WpkD';t(kLXRSV>c__C*TO"9>8h"L+e/UB/?"]+%DZ;)-d9!ffd09O7]!bYsckKU>,DjB&X(m]ubsAdHgci*<kS%iA_kpD<mebSh&HpN$@F%#-mo84<b0Yu;Q"cDkLn^m`dCuRj8E(@GKOpbJ\RH,'F?Ie8.jS=CfHN>cm9@4tUs0pTD48o7M9A>+IWFLHX&%N;l7Ee"%'&GV-h.sOf,@>u\1u^O9Y3F^<egJlIue5CcsA_mhKPU;0V.S,qaXgKjn+hRI4_j2RJf`e&*>^Dhlig`9.TZ?;R`:a*d#hAUm9q@-cI#p,K,X<LA-WrL*-BZ7CRNharIU>KWbJ%mPie_h+9i_&"NS#<1=aH~>
+endstream
+endobj
+24 0 obj
+<<
+/F1 25 0 R
+/F2 26 0 R
+>>
+endobj
+25 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+26 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+xref
+0 27
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000141 00000 n 
+0000000190 00000 n 
+0000000389 00000 n 
+0000000422 00000 n 
+0000000499 00000 n 
+0000000606 00000 n 
+0000000718 00000 n 
+0000000833 00000 n 
+0000000941 00000 n 
+0000008536 00000 n 
+0000009047 00000 n 
+0000009248 00000 n 
+0000012730 00000 n 
+0000012931 00000 n 
+0000016615 00000 n 
+0000016816 00000 n 
+0000016850 00000 n 
+0000016958 00000 n 
+0000020165 00000 n 
+0000020625 00000 n 
+0000020827 00000 n 
+0000022527 00000 n 
+0000022571 00000 n 
+0000022679 00000 n 
+trailer
+<<
+/Size 27
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+22792
+%%EOF
